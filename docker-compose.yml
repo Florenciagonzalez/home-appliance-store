@@ -1,9 +1,8 @@
-
 services:
   eureka-sv:
     build: eureka-sv
     mem_limit: 512m
-    ports: 
+    ports:
       - "8761:8761"
     networks:
       - 'homeappliance-network'
@@ -34,5 +33,15 @@ services:
       - 'homeappliance-network'
     environment:
       SPRING_DATASOURCE_URL: jdbc:mysql://host.docker.internal:3306/shopcart_service
+  users-service:
+    build: users-service
+    mem_limit: 512m
+    ports:
+      - "8083:8083"
+    networks:
+      - 'homeappliance-network'
+    environment:
+      SPRING_DATASOURCE_URL: jdbc:mysql://host.docker.internal:3306/users_service
 networks:
   homeappliance-network:
+

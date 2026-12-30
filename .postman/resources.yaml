@@ -2,6 +2,8 @@
 workspace:
   id: 7ee4f908-f1b6-443d-8a29-b55b109e2058
 
+# Each entry here maps a local resource to one or more corresponding objects in Postman Cloud
+
 cloudResources:
   collections:
     ../postman/collections/Home Appliance Store - MVP: b20b897a-2469-4c3b-b8c7-0320580bbcd1
